@@ -1,0 +1,24 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+client_secret.json
+token_youtube.json
+*.token
+*.credentials
+
+publish_downloads/
+transcript_harvest/
+archive_fast/
+archive_output/
+
+*.sqlite
+*.sqlite3
+
+# Ignore DBs by default
+*.db
+
+# But allow this one demo DB
+!archive_demo.db
